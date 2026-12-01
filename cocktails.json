@@ -3616,7 +3616,7 @@
   {
     "Name": "Blue Blazer Cocktail",
     "Page": 31,
-    "Instruction": "Use two large silver-plated mugs, with handles.\n1 Wineglass Scotch Whisky.\n1 Wineglass Boiling Water.\nPut the Whisky into one mug, and the boiling water into the other, ignite the Whisky with fire, and while blazing mix both ingredients by pouring them four or five times from one mug to the other. If well done, this will have the appearance of a continued stream of liquid fire.\nSweeten with one teaspoonful of powdered white sugar, and serve in a small bar tumbler, with a piece of lemon peel.",
+    "Instruction": "Use two large silver-plated mugs, with handles.\n 1 Wineglass Scotch Whisky.\n 1 Wineglass Boiling Water.\n Put the Whisky into one mug, and the boiling water into the other, ignite the Whisky with fire, and while blazing mix both ingredients by pouring them four or five times from one mug to the other. If well done, this will have the appearance of a continued stream of liquid fire.\n Sweeten with one teaspoonful of powdered white sugar, and serve in a small bar tumbler, with a piece of lemon peel.",
     "Color": "#FD9607",
     "Glass type": "Small tumbler",
     "Serving": "Standard",
@@ -4379,16 +4379,6 @@
         "option_letter": "keep",
         "ingredient_reduced": "Sugar",
         "option_type": "none"
-      },
-      {
-        "Ingredient": "Maraschino",
-        "ingredient_search": "Maraschino",
-        "ingredient_search_b": "Maraschino",
-        "Measure": "3 dashes",
-        "broad_ingredient": "Maraschino",
-        "option_letter": "keep",
-        "ingredient_reduced": "Maraschino",
-        "option_type": "none"
       }
     ]
   },
@@ -4401,6 +4391,16 @@
     "Serving": "Standard",
     "has_option": 0,
     "Ingredients": [
+      {
+        "Ingredient": "Maraschino",
+        "ingredient_search": "Maraschino",
+        "ingredient_search_b": "Maraschino",
+        "Measure": "3 dashes",
+        "broad_ingredient": "Maraschino",
+        "option_letter": "keep",
+        "ingredient_reduced": "Maraschino",
+        "option_type": "none"
+      },
       {
         "Ingredient": "Angostura Bitters",
         "ingredient_search": "Bitters - Angostura",
@@ -13095,9 +13095,7 @@
         "option_type": "none"
       },
       {
-        "Ingredient": "Oxygen√©e Cusenier",
-        "ingredient_search": "Anis / Anisette",
-        "ingredient_search_b": "Anis / Anisette",
+        "Ingredient": "Oxygen‚àö¬©e Cusenier",
         "Measure": "1/3",
         "broad_ingredient": "Other ingredient",
         "option_letter": "keep",
@@ -22667,7 +22665,7 @@
         "Measure": "Fill to glass (option a3)",
         "broad_ingredient": "Other ingredient",
         "option_letter": "option a3",
-        "ingredient_reduced": "What have you�",
+        "ingredient_reduced": "What have you…",
         "option_type": "a"
       }
     ]
